@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>الثورة التحريرية الجزائرية</title>
+
+<style>
+body {
+    font-family: 'Tahoma';
+    direction: rtl;
+    margin: 0;
+    background: linear-gradient(to right, #f4f4f4, #e6e6e6);
+}
+
+/* الهيدر */
+header {
+    background: linear-gradient(90deg, #006233, #d21034);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* القائمة */
+nav {
+    background: #222;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00ffcc;
+}
+
+/* الأقسام */
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+    transition: transform 0.3s;
+}
+
+section:hover {
+    transform: scale(1.02);
+}
+
+h2 {
+    color: #006233;
+    border-bottom: 2px solid #d21034;
+    padding-bottom: 5px;
+}
+
+/* الصور */
+img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* زر الرجوع للأعلى */
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: #006233;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* الفوتر */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🇩🇿 الثورة التحريرية الجزائرية الكبرى</h1>
+    <p>تاريخ مجيد ونضال شعب</p>
+</header>
+
+<nav>
+    <a href="#intro">مقدمة</a>
+    <a href="#causes">الأسباب</a>
+    <a href="#leaders">القادة</a>
+    <a href="#events">الأحداث</a>
+    <a href="#battles">المعارك</a>
+    <a href="#end">النهاية</a>
+</nav>
+
+<section id="intro">
+    <h2>📖 مقدمة</h2>
+    <p>
+        اندلعت الثورة التحريرية في 1 نوفمبر 1954 ضد الاستعمار الفرنسي،
+        واستمرت حتى تحقيق الاستقلال في 5 يوليو 1962.
+    </p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Algerian_flag.jpg">
+</section>
+
+<section id="causes">
+    <h2>⚠️ أسباب الثورة</h2>
+    <ul>
+        <li>الاستعمار الفرنسي والقمع</li>
+        <li>التمييز العنصري</li>
+        <li>نهب الثروات</li>
+        <li>فشل الحلول السياسية</li>
+        <li>الوعي الوطني</li>
+    </ul>
+</section>
+
+<section id="leaders">
+    <h2>🧑‍✈️ القادة</h2>
+    <ul>
+        <li>مصطفى بن بولعيد</li>
+        <li>ديدوش مراد</li>
+        <li>العربي بن مهيدي</li>
+        <li>كريم بلقاسم</li>
+        <li>رابح بيطاط</li>
+        <li>هواري بومدين</li>
+    </ul>
+</section>
+
+<section id="events">
+    <h2>📅 الأحداث</h2>
+    <p>
+        اندلاع الثورة 1954<br>
+        مؤتمر الصومام 1956<br>
+        معركة الجزائر 1957<br>
+        المفاوضات<br>
+        اتفاقيات إيفيان 1962
+    </p>
+</section>
+
+<section id="battles">
+    <h2>⚔️ المعارك</h2>
+    <ul>
+        <li>معركة الجزائر</li>
+        <li>معركة الجرف</li>
+        <li>معركة سوق أهراس</li>
+        <li>معارك الأوراس</li>
+    </ul>
+</section>
+
+<section id="end">
+    <h2>🏁 نهاية الثورة</h2>
+    <p>
+        انتهت الثورة باتفاقيات إيفيان وتم إعلان استقلال الجزائر في 5 يوليو 1962.
+    </p>
+</section>
+
+<button onclick="scrollToTop()" id="topBtn">↑</button>
+
+<footer>
+    <p>🇩🇿 جميع الحقوق محفوظة - موقع تعليمي</p>
+</footer>
+
+<script>
+function scrollToTop() {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+}
+</script>
+
+</body>
+</html>
